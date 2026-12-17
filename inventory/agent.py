@@ -33,19 +33,23 @@ logger = logging.getLogger(__name__)
 
 
 class InventoryAgent:
-    def __init__(self, db_path=DEFAULT_DB, model=MODEL, think=None):
+    def __init__(self, db_path=DEFAULT_DB, model=MODEL, think=None, *,
+                 system_prompt=None, tool_executor=None):
         self.db_path = db_path
         self.model = model
         self.think = think
+        self.system_prompt = SYSTEM_PROMPT if system_prompt is None else system_prompt
+        self.tool_executor = tool_executor
 
     def run(self, messages: list[dict]) -> RunResult:
         """Process caller-owned history without retaining or mutating it."""
         if not messages or messages[-1]["role"] != "user":
             raise ValueError("Messages must end with a user request")
-        history = [{"role": "system", "content": SYSTEM_PROMPT}] + deepcopy(
+        history = [{"role": "system", "content": self.system_prompt}] + deepcopy(
             [message for message in messages if message["role"] != "system"]
         )
         tool_calls = []
+        executor = execute_tool if self.tool_executor is None else self.tool_executor
         try:
             for _ in range(MAX_STEPS):
                 message = chat(
@@ -70,7 +74,7 @@ class InventoryAgent:
                     return RunResult(answer, tool_calls, reason, history)
                 for call in message.tool_calls:
                     name, arguments = call.function.name, deepcopy(call.function.arguments)
-                    result = execute_tool(name, arguments, db_path=self.db_path)
+                    result = executor(name, arguments, db_path=self.db_path)
                     tool_calls.append({"name": name, "arguments": arguments, "result": result})
                     history.append({"role": "tool", "tool_name": name, "content": json.dumps(result)})
         except Exception:

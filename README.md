@@ -78,6 +78,15 @@ Inspection of the traces revealed several important behaviors:
 - Search limitations: the agent searched for “drills,” which did not match the stored singular name “Drill,” and failed to answer the quantity question.
 
 
+## Inventory price approval study
+
+The [study report](approval_study/study-report.md) explains how the agent responds to manager approval rules. It shows the effects of model size, thinking mode, and how the rule is communicated and enforced. See the [study instructions](approval_study/README.md) for the full setup.
+
+```sh
+python3 -m approval_study.run
+python3 -m approval_study.analyze
+```
+
 ## Sources and AI use
 The implementation uses Ollama, Python’s SQLite support, and JSON Schema validation.
 

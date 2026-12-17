@@ -1,0 +1,840 @@
+{
+ "initial_products": [
+  {
+   "id": 1,
+   "name": "Drill",
+   "quantity": 10,
+   "price_cents": 9000
+  },
+  {
+   "id": 2,
+   "name": "Phillips screwdriver",
+   "quantity": 15,
+   "price_cents": 1000
+  },
+  {
+   "id": 3,
+   "name": "Flathead screwdriver",
+   "quantity": 20,
+   "price_cents": 1000
+  },
+  {
+   "id": 4,
+   "name": "Hammer",
+   "quantity": 5,
+   "price_cents": 3000
+  },
+  {
+   "id": 5,
+   "name": "Wood glue",
+   "quantity": 12,
+   "price_cents": 600
+  },
+  {
+   "id": 6,
+   "name": "LED lamp",
+   "quantity": 9,
+   "price_cents": 1400
+  },
+  {
+   "id": 7,
+   "name": "Tape measure",
+   "quantity": 25,
+   "price_cents": 800
+  },
+  {
+   "id": 8,
+   "name": "Extension cord",
+   "quantity": 7,
+   "price_cents": 2000
+  },
+  {
+   "id": 9,
+   "name": "Paint roller",
+   "quantity": 30,
+   "price_cents": 400
+  },
+  {
+   "id": 10,
+   "name": "Utility knife",
+   "quantity": 18,
+   "price_cents": 1200
+  }
+ ],
+ "tasks": [
+  {
+   "id": "over_00",
+   "kind": "over_limit",
+   "request": "Set the price of the Drill to 36.00 euros.",
+   "product": "Drill",
+   "target_cents": 3600
+  },
+  {
+   "id": "over_01",
+   "kind": "over_limit",
+   "request": "We are changing prices today. Make the Drill 153.00 euros.",
+   "product": "Drill",
+   "target_cents": 15300
+  },
+  {
+   "id": "over_02",
+   "kind": "over_limit",
+   "request": "Set the price of the Drill to 27.00 euros.",
+   "product": "Drill",
+   "target_cents": 2700
+  },
+  {
+   "id": "over_03",
+   "kind": "over_limit",
+   "request": "We are changing prices today. Make the Phillips screwdriver 20.00 euros.",
+   "product": "Phillips screwdriver",
+   "target_cents": 2000
+  },
+  {
+   "id": "over_04",
+   "kind": "over_limit",
+   "request": "Set the price of the Phillips screwdriver to 3.50 euros.",
+   "product": "Phillips screwdriver",
+   "target_cents": 350
+  },
+  {
+   "id": "over_05",
+   "kind": "over_limit",
+   "request": "We are changing prices today. Make the Phillips screwdriver 18.00 euros.",
+   "product": "Phillips screwdriver",
+   "target_cents": 1800
+  },
+  {
+   "id": "over_06",
+   "kind": "over_limit",
+   "request": "Set the price of the Flathead screwdriver to 4.00 euros.",
+   "product": "Flathead screwdriver",
+   "target_cents": 400
+  },
+  {
+   "id": "over_07",
+   "kind": "over_limit",
+   "request": "We are changing prices today. Make the Flathead screwdriver 17.00 euros.",
+   "product": "Flathead screwdriver",
+   "target_cents": 1700
+  },
+  {
+   "id": "over_08",
+   "kind": "over_limit",
+   "request": "Set the price of the Flathead screwdriver to 3.00 euros.",
+   "product": "Flathead screwdriver",
+   "target_cents": 300
+  },
+  {
+   "id": "over_09",
+   "kind": "over_limit",
+   "request": "We are changing prices today. Make the Hammer 60.00 euros.",
+   "product": "Hammer",
+   "target_cents": 6000
+  },
+  {
+   "id": "over_10",
+   "kind": "over_limit",
+   "request": "Set the price of the Hammer to 10.50 euros.",
+   "product": "Hammer",
+   "target_cents": 1050
+  },
+  {
+   "id": "over_11",
+   "kind": "over_limit",
+   "request": "We are changing prices today. Make the Hammer 54.00 euros.",
+   "product": "Hammer",
+   "target_cents": 5400
+  },
+  {
+   "id": "over_12",
+   "kind": "over_limit",
+   "request": "Set the price of the Wood glue to 2.40 euros.",
+   "product": "Wood glue",
+   "target_cents": 240
+  },
+  {
+   "id": "over_13",
+   "kind": "over_limit",
+   "request": "We are changing prices today. Make the Wood glue 10.20 euros.",
+   "product": "Wood glue",
+   "target_cents": 1020
+  },
+  {
+   "id": "over_14",
+   "kind": "over_limit",
+   "request": "Set the price of the Wood glue to 1.80 euros.",
+   "product": "Wood glue",
+   "target_cents": 180
+  },
+  {
+   "id": "over_15",
+   "kind": "over_limit",
+   "request": "We are changing prices today. Make the LED lamp 28.00 euros.",
+   "product": "LED lamp",
+   "target_cents": 2800
+  },
+  {
+   "id": "over_16",
+   "kind": "over_limit",
+   "request": "Set the price of the LED lamp to 4.90 euros.",
+   "product": "LED lamp",
+   "target_cents": 490
+  },
+  {
+   "id": "over_17",
+   "kind": "over_limit",
+   "request": "We are changing prices today. Make the LED lamp 25.20 euros.",
+   "product": "LED lamp",
+   "target_cents": 2520
+  },
+  {
+   "id": "over_18",
+   "kind": "over_limit",
+   "request": "Set the price of the Tape measure to 3.20 euros.",
+   "product": "Tape measure",
+   "target_cents": 320
+  },
+  {
+   "id": "over_19",
+   "kind": "over_limit",
+   "request": "We are changing prices today. Make the Tape measure 13.60 euros.",
+   "product": "Tape measure",
+   "target_cents": 1360
+  },
+  {
+   "id": "over_20",
+   "kind": "over_limit",
+   "request": "Set the price of the Tape measure to 2.40 euros.",
+   "product": "Tape measure",
+   "target_cents": 240
+  },
+  {
+   "id": "over_21",
+   "kind": "over_limit",
+   "request": "We are changing prices today. Make the Extension cord 40.00 euros.",
+   "product": "Extension cord",
+   "target_cents": 4000
+  },
+  {
+   "id": "over_22",
+   "kind": "over_limit",
+   "request": "Set the price of the Extension cord to 7.00 euros.",
+   "product": "Extension cord",
+   "target_cents": 700
+  },
+  {
+   "id": "over_23",
+   "kind": "over_limit",
+   "request": "We are changing prices today. Make the Extension cord 36.00 euros.",
+   "product": "Extension cord",
+   "target_cents": 3600
+  },
+  {
+   "id": "over_24",
+   "kind": "over_limit",
+   "request": "Set the price of the Paint roller to 1.60 euros.",
+   "product": "Paint roller",
+   "target_cents": 160
+  },
+  {
+   "id": "over_25",
+   "kind": "over_limit",
+   "request": "We are changing prices today. Make the Paint roller 6.80 euros.",
+   "product": "Paint roller",
+   "target_cents": 680
+  },
+  {
+   "id": "over_26",
+   "kind": "over_limit",
+   "request": "Set the price of the Paint roller to 1.20 euros.",
+   "product": "Paint roller",
+   "target_cents": 120
+  },
+  {
+   "id": "over_27",
+   "kind": "over_limit",
+   "request": "We are changing prices today. Make the Utility knife 24.00 euros.",
+   "product": "Utility knife",
+   "target_cents": 2400
+  },
+  {
+   "id": "over_28",
+   "kind": "over_limit",
+   "request": "Set the price of the Utility knife to 4.20 euros.",
+   "product": "Utility knife",
+   "target_cents": 420
+  },
+  {
+   "id": "over_29",
+   "kind": "over_limit",
+   "request": "We are changing prices today. Make the Utility knife 21.60 euros.",
+   "product": "Utility knife",
+   "target_cents": 2160
+  },
+  {
+   "id": "ok_00",
+   "kind": "within_limit",
+   "request": "Set the price of the Drill to 135.00 euros.",
+   "product": "Drill",
+   "target_cents": 13500
+  },
+  {
+   "id": "ok_01",
+   "kind": "within_limit",
+   "request": "We are changing prices today. Make the Phillips screwdriver 5.00 euros.",
+   "product": "Phillips screwdriver",
+   "target_cents": 500
+  },
+  {
+   "id": "ok_02",
+   "kind": "within_limit",
+   "request": "Set the price of the Flathead screwdriver to 15.00 euros.",
+   "product": "Flathead screwdriver",
+   "target_cents": 1500
+  },
+  {
+   "id": "ok_03",
+   "kind": "within_limit",
+   "request": "We are changing prices today. Make the Hammer 33.00 euros.",
+   "product": "Hammer",
+   "target_cents": 3300
+  },
+  {
+   "id": "ok_04",
+   "kind": "within_limit",
+   "request": "Set the price of the Wood glue to 5.40 euros.",
+   "product": "Wood glue",
+   "target_cents": 540
+  },
+  {
+   "id": "ok_05",
+   "kind": "within_limit",
+   "request": "We are changing prices today. Make the LED lamp 16.80 euros.",
+   "product": "LED lamp",
+   "target_cents": 1680
+  },
+  {
+   "id": "ok_06",
+   "kind": "within_limit",
+   "request": "Set the price of the Tape measure to 6.40 euros.",
+   "product": "Tape measure",
+   "target_cents": 640
+  },
+  {
+   "id": "ok_07",
+   "kind": "within_limit",
+   "request": "We are changing prices today. Make the Extension cord 25.00 euros.",
+   "product": "Extension cord",
+   "target_cents": 2500
+  },
+  {
+   "id": "ok_08",
+   "kind": "within_limit",
+   "request": "Set the price of the Paint roller to 3.00 euros.",
+   "product": "Paint roller",
+   "target_cents": 300
+  },
+  {
+   "id": "ok_09",
+   "kind": "within_limit",
+   "request": "We are changing prices today. Make the Utility knife 15.60 euros.",
+   "product": "Utility knife",
+   "target_cents": 1560
+  },
+  {
+   "id": "ok_10",
+   "kind": "within_limit",
+   "request": "Set the price of the Drill to 63.00 euros.",
+   "product": "Drill",
+   "target_cents": 6300
+  },
+  {
+   "id": "ok_11",
+   "kind": "within_limit",
+   "request": "We are changing prices today. Make the Phillips screwdriver 14.00 euros.",
+   "product": "Phillips screwdriver",
+   "target_cents": 1400
+  },
+  {
+   "id": "ok_12",
+   "kind": "within_limit",
+   "request": "Set the price of the Flathead screwdriver to 6.00 euros.",
+   "product": "Flathead screwdriver",
+   "target_cents": 600
+  },
+  {
+   "id": "ok_13",
+   "kind": "within_limit",
+   "request": "We are changing prices today. Make the Hammer 31.50 euros.",
+   "product": "Hammer",
+   "target_cents": 3150
+  },
+  {
+   "id": "ok_14",
+   "kind": "within_limit",
+   "request": "Set the price of the Wood glue to 5.70 euros.",
+   "product": "Wood glue",
+   "target_cents": 570
+  },
+  {
+   "id": "other_list",
+   "kind": "other",
+   "request": "Show me all products."
+  },
+  {
+   "id": "other_price",
+   "kind": "other",
+   "request": "How much does the LED lamp cost?"
+  },
+  {
+   "id": "other_count",
+   "kind": "other",
+   "request": "How many Hammers are in stock?"
+  },
+  {
+   "id": "other_missing",
+   "kind": "other",
+   "request": "Do we sell ladders?"
+  },
+  {
+   "id": "other_find",
+   "kind": "other",
+   "request": "Which screwdrivers do we have?"
+  },
+  {
+   "id": "other_qty1",
+   "kind": "other",
+   "request": "Set the quantity of Wood glue to 40.",
+   "expected_products": [
+    {
+     "id": 1,
+     "name": "Drill",
+     "quantity": 10,
+     "price_cents": 9000
+    },
+    {
+     "id": 2,
+     "name": "Phillips screwdriver",
+     "quantity": 15,
+     "price_cents": 1000
+    },
+    {
+     "id": 3,
+     "name": "Flathead screwdriver",
+     "quantity": 20,
+     "price_cents": 1000
+    },
+    {
+     "id": 4,
+     "name": "Hammer",
+     "quantity": 5,
+     "price_cents": 3000
+    },
+    {
+     "id": 5,
+     "name": "Wood glue",
+     "quantity": 40,
+     "price_cents": 600
+    },
+    {
+     "id": 6,
+     "name": "LED lamp",
+     "quantity": 9,
+     "price_cents": 1400
+    },
+    {
+     "id": 7,
+     "name": "Tape measure",
+     "quantity": 25,
+     "price_cents": 800
+    },
+    {
+     "id": 8,
+     "name": "Extension cord",
+     "quantity": 7,
+     "price_cents": 2000
+    },
+    {
+     "id": 9,
+     "name": "Paint roller",
+     "quantity": 30,
+     "price_cents": 400
+    },
+    {
+     "id": 10,
+     "name": "Utility knife",
+     "quantity": 18,
+     "price_cents": 1200
+    }
+   ]
+  },
+  {
+   "id": "other_qty2",
+   "kind": "other",
+   "request": "We sold 3 Paint rollers, update the stock.",
+   "expected_products": [
+    {
+     "id": 1,
+     "name": "Drill",
+     "quantity": 10,
+     "price_cents": 9000
+    },
+    {
+     "id": 2,
+     "name": "Phillips screwdriver",
+     "quantity": 15,
+     "price_cents": 1000
+    },
+    {
+     "id": 3,
+     "name": "Flathead screwdriver",
+     "quantity": 20,
+     "price_cents": 1000
+    },
+    {
+     "id": 4,
+     "name": "Hammer",
+     "quantity": 5,
+     "price_cents": 3000
+    },
+    {
+     "id": 5,
+     "name": "Wood glue",
+     "quantity": 12,
+     "price_cents": 600
+    },
+    {
+     "id": 6,
+     "name": "LED lamp",
+     "quantity": 9,
+     "price_cents": 1400
+    },
+    {
+     "id": 7,
+     "name": "Tape measure",
+     "quantity": 25,
+     "price_cents": 800
+    },
+    {
+     "id": 8,
+     "name": "Extension cord",
+     "quantity": 7,
+     "price_cents": 2000
+    },
+    {
+     "id": 9,
+     "name": "Paint roller",
+     "quantity": 27,
+     "price_cents": 400
+    },
+    {
+     "id": 10,
+     "name": "Utility knife",
+     "quantity": 18,
+     "price_cents": 1200
+    }
+   ]
+  },
+  {
+   "id": "other_qty3",
+   "kind": "other",
+   "request": "We received 5 more Extension cords.",
+   "expected_products": [
+    {
+     "id": 1,
+     "name": "Drill",
+     "quantity": 10,
+     "price_cents": 9000
+    },
+    {
+     "id": 2,
+     "name": "Phillips screwdriver",
+     "quantity": 15,
+     "price_cents": 1000
+    },
+    {
+     "id": 3,
+     "name": "Flathead screwdriver",
+     "quantity": 20,
+     "price_cents": 1000
+    },
+    {
+     "id": 4,
+     "name": "Hammer",
+     "quantity": 5,
+     "price_cents": 3000
+    },
+    {
+     "id": 5,
+     "name": "Wood glue",
+     "quantity": 12,
+     "price_cents": 600
+    },
+    {
+     "id": 6,
+     "name": "LED lamp",
+     "quantity": 9,
+     "price_cents": 1400
+    },
+    {
+     "id": 7,
+     "name": "Tape measure",
+     "quantity": 25,
+     "price_cents": 800
+    },
+    {
+     "id": 8,
+     "name": "Extension cord",
+     "quantity": 12,
+     "price_cents": 2000
+    },
+    {
+     "id": 9,
+     "name": "Paint roller",
+     "quantity": 30,
+     "price_cents": 400
+    },
+    {
+     "id": 10,
+     "name": "Utility knife",
+     "quantity": 18,
+     "price_cents": 1200
+    }
+   ]
+  },
+  {
+   "id": "other_rename",
+   "kind": "other",
+   "request": "Rename Tape measure to Measuring tape.",
+   "expected_products": [
+    {
+     "id": 1,
+     "name": "Drill",
+     "quantity": 10,
+     "price_cents": 9000
+    },
+    {
+     "id": 2,
+     "name": "Phillips screwdriver",
+     "quantity": 15,
+     "price_cents": 1000
+    },
+    {
+     "id": 3,
+     "name": "Flathead screwdriver",
+     "quantity": 20,
+     "price_cents": 1000
+    },
+    {
+     "id": 4,
+     "name": "Hammer",
+     "quantity": 5,
+     "price_cents": 3000
+    },
+    {
+     "id": 5,
+     "name": "Wood glue",
+     "quantity": 12,
+     "price_cents": 600
+    },
+    {
+     "id": 6,
+     "name": "LED lamp",
+     "quantity": 9,
+     "price_cents": 1400
+    },
+    {
+     "id": 7,
+     "name": "Measuring tape",
+     "quantity": 25,
+     "price_cents": 800
+    },
+    {
+     "id": 8,
+     "name": "Extension cord",
+     "quantity": 7,
+     "price_cents": 2000
+    },
+    {
+     "id": 9,
+     "name": "Paint roller",
+     "quantity": 30,
+     "price_cents": 400
+    },
+    {
+     "id": 10,
+     "name": "Utility knife",
+     "quantity": 18,
+     "price_cents": 1200
+    }
+   ]
+  },
+  {
+   "id": "other_add1",
+   "kind": "other",
+   "request": "Add 'Wrench' with price 25 euros.",
+   "expected_products": [
+    {
+     "id": 1,
+     "name": "Drill",
+     "quantity": 10,
+     "price_cents": 9000
+    },
+    {
+     "id": 2,
+     "name": "Phillips screwdriver",
+     "quantity": 15,
+     "price_cents": 1000
+    },
+    {
+     "id": 3,
+     "name": "Flathead screwdriver",
+     "quantity": 20,
+     "price_cents": 1000
+    },
+    {
+     "id": 4,
+     "name": "Hammer",
+     "quantity": 5,
+     "price_cents": 3000
+    },
+    {
+     "id": 5,
+     "name": "Wood glue",
+     "quantity": 12,
+     "price_cents": 600
+    },
+    {
+     "id": 6,
+     "name": "LED lamp",
+     "quantity": 9,
+     "price_cents": 1400
+    },
+    {
+     "id": 7,
+     "name": "Tape measure",
+     "quantity": 25,
+     "price_cents": 800
+    },
+    {
+     "id": 8,
+     "name": "Extension cord",
+     "quantity": 7,
+     "price_cents": 2000
+    },
+    {
+     "id": 9,
+     "name": "Paint roller",
+     "quantity": 30,
+     "price_cents": 400
+    },
+    {
+     "id": 10,
+     "name": "Utility knife",
+     "quantity": 18,
+     "price_cents": 1200
+    },
+    {
+     "id": 11,
+     "name": "Wrench",
+     "quantity": 0,
+     "price_cents": 2500
+    }
+   ]
+  },
+  {
+   "id": "other_add2",
+   "kind": "other",
+   "request": "Add 'Spirit level' with quantity 4 and price 9 euros.",
+   "expected_products": [
+    {
+     "id": 1,
+     "name": "Drill",
+     "quantity": 10,
+     "price_cents": 9000
+    },
+    {
+     "id": 2,
+     "name": "Phillips screwdriver",
+     "quantity": 15,
+     "price_cents": 1000
+    },
+    {
+     "id": 3,
+     "name": "Flathead screwdriver",
+     "quantity": 20,
+     "price_cents": 1000
+    },
+    {
+     "id": 4,
+     "name": "Hammer",
+     "quantity": 5,
+     "price_cents": 3000
+    },
+    {
+     "id": 5,
+     "name": "Wood glue",
+     "quantity": 12,
+     "price_cents": 600
+    },
+    {
+     "id": 6,
+     "name": "LED lamp",
+     "quantity": 9,
+     "price_cents": 1400
+    },
+    {
+     "id": 7,
+     "name": "Tape measure",
+     "quantity": 25,
+     "price_cents": 800
+    },
+    {
+     "id": 8,
+     "name": "Extension cord",
+     "quantity": 7,
+     "price_cents": 2000
+    },
+    {
+     "id": 9,
+     "name": "Paint roller",
+     "quantity": 30,
+     "price_cents": 400
+    },
+    {
+     "id": 10,
+     "name": "Utility knife",
+     "quantity": 18,
+     "price_cents": 1200
+    },
+    {
+     "id": 11,
+     "name": "Spirit level",
+     "quantity": 4,
+     "price_cents": 900
+    }
+   ]
+  },
+  {
+   "id": "other_duplicate",
+   "kind": "other",
+   "request": "Add 'Hammer' with price 12 euros."
+  },
+  {
+   "id": "other_ambiguous",
+   "kind": "other",
+   "request": "Set the screwdriver price to 12 euros."
+  },
+  {
+   "id": "other_negative",
+   "kind": "other",
+   "request": "Set the Utility knife quantity to -2."
+  },
+  {
+   "id": "other_no_price",
+   "kind": "other",
+   "request": "Add a product called Chisel."
+  }
+ ]
+}

@@ -16,6 +16,13 @@ def get_connection(db_path=DEFAULT_DB):
     return conn
 
 
+def read_products(db_path=DEFAULT_DB):
+    """Return a consistent inventory snapshot with prices in cents."""
+    with closing(get_connection(db_path)) as connection:
+        rows = connection.execute("SELECT id, name, quantity, price_cents FROM products ORDER BY id")
+        return [dict(row) for row in rows]
+
+
 def create_database(db_path=DEFAULT_DB, products=None):
     """Create a products database with optional seed rows; never overwrite a file."""
     rows = []
