@@ -38,6 +38,8 @@ The agent uses a local Ollama model to interpret requests and select inventory t
 
 ![Agent loop](docs/agent_loop.png)
 
+*Agent loop*
+
 ## Evaluation
 The evaluation contains 20 tasks covering inventory questions, product creation, modifications, ambiguous requests, duplicates, and invalid values.
 
@@ -46,11 +48,13 @@ Each task runs against a fresh database initialized with the same inventory. The
 - Whether the execution stop reason matches the expectation.
 - How many tool calls were invalid.
 - Whether the answer matches the expected meaning.
-Answer correctness is assessed by a separate qwen3.5:2b judge with thinking disabled. The judge receives only the request, expected answer, and actual answer. Database and tool-call checks are performed independently in Python.
+Answer correctness is assessed by a separate `qwen3.5:2b` judge with thinking disabled. The judge receives only the request, expected answer, and actual answer. Database and tool-call checks are performed independently in Python.
 
 Each run saves the task definitions, configuration, timing, and a trace for every task. The systems being evaluated do not receive the expected outcomes.
 
 ![Evaluation flow](docs/evaluation.png)
+
+*Evaluation flow*
 
 ## Results and analysis
 The scripted baseline and `qwen2.5:7b` agent were evaluated on the same 20 tasks, using identical initial inventories and expected outcomes. Answers were graded by `qwen3.5:2b` with thinking disabled.
@@ -75,6 +79,6 @@ Inspection of the traces revealed several important behaviors:
 
 
 ## Sources and AI use
-The implementation uses Ollama, Python’s SQLite support, and JSON Schema validation. The design follows the course materials on agents and tool use.
+The implementation uses Ollama, Python’s SQLite support, and JSON Schema validation.
 
 AI assistance was used to discuss the architecture, refactor and improve the code, and prepare evaluation tasks. All answers were valided, proposed changes were reviewed to ensure understanding and correctness.

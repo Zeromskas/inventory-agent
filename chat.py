@@ -1,4 +1,4 @@
-"""Terminal chat and conversation history. Run: python3 project/chat.py"""
+"""Chat with the inventory agent."""
 import json
 
 from inventory.agent import InventoryAgent, MODEL

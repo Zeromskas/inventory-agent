@@ -1,4 +1,4 @@
-"""Run evaluation: python3 project/evaluate.py [--system baseline] [--judge-model MODEL]."""
+"""Evaluate the inventory agent or scripted baseline."""
 import argparse
 from datetime import datetime, timezone
 import json
